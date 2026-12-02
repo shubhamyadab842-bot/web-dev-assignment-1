@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<!--
+  Section : B.Tech Core - Sec E
+  Project : Personal Portfolio Website (Web Dev I - Lab Assignment 1)
+  Page    : index.html
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Shubham, B.Tech CSE student">
+  <title>Shubham | Personal Portfolio</title>
+</head>
+<body>
+
+  <!-- Accessibility: lets keyboard users jump past the navigation -->
+  <a href="#main-content">Skip to main content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header>
+    <h1>Shubham's Portfolio</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ================= HERO ================= -->
+    <section id="home">
+      <h2>Hello, I'm Shubham</h2>
+      <p>Welcome to my portfolio! I am a first-year B.Tech CSE student who loves learning web development.</p>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about">
+      <h2>About Me</h2>
+      <!-- Save your photo as images/profile.jpg (lowercase, no spaces) -->
+      <img src="images/profile.jpg" alt="Profile photo of Shubham" width="200" height="200">
+      <p>
+        I am a first-year B.Tech Computer Science student at K.R. Mangalam University
+        (batch 2026–30). I am learning HTML, CSS and JavaScript and enjoy building small
+        projects and taking part in hackathons.
+      </p>
+    </section>
+
+    <!-- ================= SKILLS (TABLE) ================= -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <table border="1">
+        <caption>My skills and learning levels</caption>
+        <thead>
+          <tr>
+            <th scope="col">Skill / Tool</th>
+            <th scope="col">Learning Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>Git &amp; GitHub</td>
+            <td>Beginner</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <article>
+        <h3>Phishing Awareness Platform</h3>
+        <p>A web page that teaches users how to spot phishing attempts.</p>
+      </article>
+
+      <article>
+        <h3>Personal Portfolio Website</h3>
+        <p>This one-page website built with semantic HTML.</p>
+      </article>
+
+      <article>
+        <h3>Sample Project</h3>
+        <p>Replace this with a one-line description of another project.</p>
+      </article>
+    </section>
+
+    <!-- ================= CONTACT (FORM) ================= -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <p>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" placeholder="Enter your email" required>
+        </p>
+
+        <p>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here" required></textarea>
+        </p>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>&copy; 2026 Shubham. All rights reserved.</p>
+    <ul>
+      <li><a href="https://github.com/shubhamyadab842-bot" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/shubham-abb8b4413/" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:2601010250@krmu.edu.in">Email</a></li>
+    </ul>
+  </footer>
+
+</body>
+</html>
